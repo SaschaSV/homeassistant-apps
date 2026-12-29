@@ -53,6 +53,13 @@ Ein vollständiges HA-App-Backup enthält beide Bestände und gehört entspreche
 
 ## Erfassen und auswerten
 
+Oben in der **Übersicht** stehen die Getränkevorlagen und das KI-Textfeld.
+Mit **Nachtragen** wählst du erst das Datum und dann die gewünschte Vorlage.
+**Eingabe** rechts unten öffnet den Chat auf jeder Seite in einem eigenen Fenster.
+Dein Entwurf bleibt beim Schließen und beim Seitenwechsel erhalten. Erst **Senden**
+übermittelt die Eingabe. Ein noch laufender Auftrag wird nach dem Neuladen im
+selben Tab anhand seiner Kennung weiter abgefragt.
+
 Eine Vorlage öffnet ein Bearbeitungsblatt. Menge, Stärke, Anzahl und Datum prüfen und
 speichern. Mehrere gleiche Getränke werden einzeln gespeichert und können einzeln
 korrigiert werden. Eine Eintragsänderung verändert keine Vorlage. Unter Einstellungen → Vorlagen öffnet **Bearbeiten** die Standardwerte. **Nach oben / Nach unten** ändert die Reihenfolge auch in der Schnellauswahl; **Ausblenden** entfernt eine Vorlage aus der Schnellauswahl, ohne Einträge zu löschen. **Als Standard
@@ -224,6 +231,17 @@ Fachquellen (geprüft 16.11.2026):
 - [WHO: Heavy episodic drinking](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/459?lang=en)
 
 ## Bezugszeiträume und die längsten Streaks
+
+Die Balken unter der Eingabe vergleichen die Menge Reinalkohol seit dem 1. Januar
+bis einschließlich heute mit demselben Zeitraum der beiden Vorjahre. Am 29. Februar
+endet der Vergleich in Jahren ohne Schalttag am 28. Februar. Wählst du oben ein
+abgeschlossenes Bezugsjahr, siehst du drei ganze Kalenderjahre. Tippe auf einen
+Balken, um genau diesen Zeitraum auszuwerten.
+
+Ein Strich kennzeichnet einen Zeitraum vor Beginn der Historie. Ein Stern markiert
+eine erst im Jahresverlauf begonnene Erfassung. Bei einer solchen Lücke im Bezugsjahr
+oder Vorjahr entfällt die Veränderungsangabe. Bei 0 g im Vorjahr steht der Unterschied
+in Gramm, sonst in Prozent. Gerechnet wird mit den ungerundeten Summen.
 
 Die Statistik öffnet sich mit **Dieses Jahr**, vom 1. Januar des aktuellen Jahres
 bis heute. Das Jahr wird automatisch aus dem aktuellen Berlin-Datum bestimmt. Auch

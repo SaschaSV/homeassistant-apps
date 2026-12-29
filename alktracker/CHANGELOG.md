@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.0.11
+
+- Getränkevorlagen und KI-Chat stehen oben auf der Übersicht. Über „Nachtragen“ lässt sich für ein anderes Datum jede aktive Vorlage auswählen.
+- „Eingabe“ öffnet auf jeder Seite ein eigenes Fenster mit dem aktuellen Entwurf. Der erste Tipp beim Wechsel in die eingebettete App bleibt erhalten.
+- Der Jahresvergleich zeigt Gramm Reinalkohol bis heute und die gleichen Zeiträume der beiden Vorjahre. Ein Tipp auf einen Balken öffnet die zugehörige Auswertung.
+- Die Eingabe bleibt bei verzögerten oder fehlgeschlagenen Statistiken verfügbar. Laufende KI-Aufträge werden nach dem Neuladen weiter abgefragt.
+- Korrekturen bei Datumsfeldern, Standardwerten, Löschmeldungen und Rücknahmen.
+
 ## 1.0.9
 
 - Zweites privates Profil über die stabile Home-Assistant-Benutzer-ID in `secondary_user_id`, ohne zusätzliche Anmeldung.
