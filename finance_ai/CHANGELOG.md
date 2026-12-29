@@ -1,5 +1,15 @@
 # Änderungen
 
+## 0.4.0
+
+- **Gemeinsam** zeigt sofort, wer wem wie viel schuldet. Der Stand gilt bis heute, auch beim Blättern durch frühere Monate.
+- Beim Eintragen seht ihr beide Anteile in Euro. Rückzahlungen zeigen den verbleibenden Betrag vor dem Speichern. Die App überweist kein Geld.
+- Ausgaben und Rückzahlungen haben getrennte Listen. Tippt auf einen Eintrag, um Details zu sehen, ihn zu ändern oder zu löschen.
+- Die Ansicht aktualisiert sich beim Zurückkehren. Bei Verbindungsfehlern zeigt sie einen Hinweis. Ist der Stand inzwischen geändert, prüft die App eine neue Rückzahlung vor dem Speichern.
+- Weitere Korrekturen betreffen die Sortierung im Haushaltsbuch, Kontofilter, Mikrofonmeldungen und die Zuordnung der zweiten HA-Anmeldung.
+
+Die bisherige Konfiguration bleibt erhalten. Bitte das Update mit App-Backup installieren.
+
 ## 0.3.2
 
 - Importmeldungen stehen nur noch im Importfenster. Die kompakte Meldung lässt sich

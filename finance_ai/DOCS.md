@@ -1,5 +1,29 @@
 # Einrichten und bedienen
 
+## Wer schuldet wem wie viel?
+
+Öffnet **Gemeinsam**. Oben steht, wer wem noch Geld schuldet oder ob ihr ausgeglichen seid.
+Der Betrag berücksichtigt alle gemeinsamen Einträge bis einschließlich heute. **Wie kommt das zustande?**
+zeigt euch, was ihr füreinander bezahlt und schon zurückgezahlt habt.
+
+1. Wählt **Gemeinsame Ausgabe**, tragt den gesamten Betrag ein und wählt aus, wer bezahlt hat.
+   Bei **Halbe-halbe** teilt die App centgenau. Über **Anders aufteilen** könnt ihr euren eigenen
+   Prozentsatz ändern. Beide Anteile stehen in Euro direkt darunter.
+2. Wenn Geld zurückgezahlt wurde, wählt **Ausgleich erfassen**. Richtung und offener Betrag sind
+   vorbelegt. Für eine Teilzahlung ändert ihr den Betrag. Prüft den neuen Stand, bestätigt die
+   bereits erfolgte Zahlung und speichert. Die App löst keine Überweisung aus.
+3. Über die Pfeile blättert ihr durch die Monate. Tippt auf den Monat für einen eigenen Zeitraum
+   oder ein ganzes Jahr. Die Summe darunter enthält die gemeinsamen Ausgaben dieses Zeitraums.
+   Rückzahlungen stehen im eigenen Reiter und erhöhen diese Summe nicht.
+4. Zum Ändern oder Löschen tippt ihr auf die Zeile. Das Download-Symbol öffnet den Export als CSV oder ODS.
+
+Beispiel mit fiktiven Beträgen. Du bezahlst 60 € für euch beide, die andere Person 20 €.
+Bei gleicher Teilung bekommst du noch 20 €. Nach einer Rückzahlung von 5 € sind noch 15 € offen.
+
+Die Frage „Wer schuldet wem wie viel?“ beantwortet der App-Chat direkt auf dem Gerät.
+Verwendet im Profil einen Vornamen, damit die andere Person ihn sieht. Steht dort noch „Ich“,
+zeigt die App der anderen Person die Profilnummer an. Persönliche Einträge bleiben getrennt.
+
 ## CSV-Altbestand importieren
 
 Unter **Daten und Export** das Ziel **Haushaltsbuch** auswählen und die CSV öffnen.

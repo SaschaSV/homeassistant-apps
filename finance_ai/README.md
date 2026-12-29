@@ -1,5 +1,9 @@
 # Finanzhaushalt AI
 
+Unter **Gemeinsam** steht direkt, wer wem wie viel schuldet. Beim Eintragen könnt ihr
+beide Anteile sehen und bereits erfolgte Rückzahlungen ganz oder teilweise festhalten.
+[So funktioniert die gemeinsame Übersicht](DOCS.md#wer-schuldet-wem-wie-viel).
+
 Deutschsprachiger Finanzhaushalt für Home Assistant OS: Planung, Haushaltsbuch,
 Kontostände, CSV/ODS/XLSX-Import, Diktat, gemeinsames Ausgabenbuch und optionale OVHcloud-KI.
 
